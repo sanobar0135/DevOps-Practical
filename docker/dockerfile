@@ -1,0 +1,2 @@
+FROM baseImage
+WORKDIR /Users/sanobartamboli05/DevOps-Practical/python.py
