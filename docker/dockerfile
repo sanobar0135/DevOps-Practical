@@ -1,2 +1,4 @@
 FROM baseImage
 WORKDIR /Users/sanobartamboli05/DevOps-Practical/python.py
+RUN print
+COPY requirements.txt docker
